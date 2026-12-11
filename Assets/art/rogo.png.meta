@@ -1,0 +1,1612 @@
+fileFormatVersion: 2
+guid: e1f493a1db03a884386c319900a1cbe6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8408871977999633570
+    second: rogo_0
+  - first:
+      213: 8309415804419797662
+    second: rogo_1
+  - first:
+      213: -5379120765492053264
+    second: rogo_2
+  - first:
+      213: -5441493433468162446
+    second: rogo_3
+  - first:
+      213: -3096051762920933236
+    second: rogo_4
+  - first:
+      213: -8308736954104902005
+    second: rogo_5
+  - first:
+      213: 2487855330216551881
+    second: rogo_6
+  - first:
+      213: 8556613394248123039
+    second: rogo_7
+  - first:
+      213: 3983102475031182856
+    second: rogo_8
+  - first:
+      213: -29383660052639628
+    second: rogo_9
+  - first:
+      213: -2720740896067367733
+    second: rogo_10
+  - first:
+      213: 624706088517551639
+    second: rogo_11
+  - first:
+      213: 8627296361556068855
+    second: rogo_12
+  - first:
+      213: -8737862100927898010
+    second: rogo_13
+  - first:
+      213: -7542875722848645518
+    second: rogo_14
+  - first:
+      213: 490393527512955730
+    second: rogo_15
+  - first:
+      213: -7693109506540106892
+    second: rogo_16
+  - first:
+      213: 591361690435755835
+    second: rogo_17
+  - first:
+      213: 2634926927852805423
+    second: rogo_18
+  - first:
+      213: -973105836265428167
+    second: rogo_19
+  - first:
+      213: -5761701119319558086
+    second: rogo_20
+  - first:
+      213: 822377376100387481
+    second: rogo_21
+  - first:
+      213: 8059728556765756664
+    second: rogo_22
+  - first:
+      213: 6886689860078986850
+    second: rogo_23
+  - first:
+      213: 7650436262511799556
+    second: rogo_24
+  - first:
+      213: 6669760506097775621
+    second: rogo_25
+  - first:
+      213: -8790448334269865271
+    second: rogo_26
+  - first:
+      213: 1160118792087379769
+    second: rogo_27
+  - first:
+      213: -703832536528270067
+    second: rogo_28
+  - first:
+      213: 1494817119143023763
+    second: rogo_29
+  - first:
+      213: -6599461960865334964
+    second: rogo_30
+  - first:
+      213: -7229652011864930807
+    second: rogo_31
+  - first:
+      213: 4503659681015653773
+    second: rogo_32
+  - first:
+      213: -1321759994354008219
+    second: rogo_33
+  - first:
+      213: -792347435773857893
+    second: rogo_34
+  - first:
+      213: -7319783789433015025
+    second: rogo_35
+  - first:
+      213: -7457902090205591711
+    second: rogo_36
+  - first:
+      213: -5447205840393339046
+    second: rogo_37
+  - first:
+      213: 2632682499002298454
+    second: rogo_38
+  - first:
+      213: 5501353854168460478
+    second: rogo_39
+  - first:
+      213: -6634269430527470516
+    second: rogo_40
+  - first:
+      213: 362312963123918746
+    second: rogo_41
+  - first:
+      213: 8769978890333868099
+    second: rogo_42
+  - first:
+      213: -6615723274358778528
+    second: rogo_43
+  - first:
+      213: -4513271630056378753
+    second: rogo_44
+  - first:
+      213: -5460649063407031297
+    second: rogo_45
+  - first:
+      213: -1288429900504576436
+    second: rogo_46
+  - first:
+      213: -4780100070226985502
+    second: rogo_47
+  - first:
+      213: -7139844790420939702
+    second: rogo_48
+  - first:
+      213: -5418500358606541440
+    second: rogo_49
+  - first:
+      213: -931189366601310941
+    second: rogo_50
+  - first:
+      213: 6141010602255299145
+    second: rogo_51
+  - first:
+      213: 6424779757021173576
+    second: rogo_52
+  - first:
+      213: -4598857248947729384
+    second: rogo_53
+  - first:
+      213: 8477990234084152684
+    second: rogo_54
+  - first:
+      213: 7834444449046049366
+    second: rogo_55
+  - first:
+      213: -4620622409518422066
+    second: rogo_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rogo_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 681
+        width: 47
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e537895fc7fad4b80800000000000000
+      internalID: -8408871977999633570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_1
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 665
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92757126a9f05370800000000000000
+      internalID: 8309415804419797662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_2
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 0
+        width: 2097
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa3be0e9268955b0800000000000000
+      internalID: -5379120765492053264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_3
+      rect:
+        serializedVersion: 2
+        x: 2075
+        y: 698
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e62827d8eeb74b0800000000000000
+      internalID: -5441493433468162446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_4
+      rect:
+        serializedVersion: 2
+        x: 2104
+        y: 644
+        width: 51
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8830e0435d9805d0800000000000000
+      internalID: -3096051762920933236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 618
+        width: 71
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e8a6603cf61bc80800000000000000
+      internalID: -8308736954104902005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 630
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5ae1add33a68220800000000000000
+      internalID: 2487855330216551881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_7
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 628
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9242841c823fb670800000000000000
+      internalID: 8556613394248123039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_8
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 602
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e76300992d64730800000000000000
+      internalID: 3983102475031182856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_9
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 609
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4709c5487bb979ff0800000000000000
+      internalID: -29383660052639628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_10
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 618
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bccc604f19cfd3ad0800000000000000
+      internalID: -2720740896067367733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_11
+      rect:
+        serializedVersion: 2
+        x: 2095
+        y: 644
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716cc1fa0e66ba800800000000000000
+      internalID: 624706088517551639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_12
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 612
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9c19ad4505ab770800000000000000
+      internalID: 8627296361556068855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_13
+      rect:
+        serializedVersion: 2
+        x: 2110
+        y: 578
+        width: 43
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e18d1e6b0ecb680800000000000000
+      internalID: -8737862100927898010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_14
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 574
+        width: 49
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e40b27e72525790800000000000000
+      internalID: -7542875722848645518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_15
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 562
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b7f87a05a3ec600800000000000000
+      internalID: 490393527512955730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_16
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 586
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b0f74e9a59c3590800000000000000
+      internalID: -7693109506540106892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_17
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 592
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f92340350f43800800000000000000
+      internalID: 591361690435755835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_18
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 552
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d17c79414219420800000000000000
+      internalID: 2634926927852805423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_19
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 562
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b2a8cc565de72f0800000000000000
+      internalID: -973105836265428167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_20
+      rect:
+        serializedVersion: 2
+        x: 2096
+        y: 548
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38bcf8db535a00b0800000000000000
+      internalID: -5761701119319558086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 522
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a08cdcddba96b00800000000000000
+      internalID: 822377376100387481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_22
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 438
+        width: 73
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc381c8b68e9df60800000000000000
+      internalID: 8059728556765756664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_23
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 543
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266ea44c0ff629f50800000000000000
+      internalID: 6886689860078986850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_24
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 484
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d68cb3f3fcb2a60800000000000000
+      internalID: 7650436262511799556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_25
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 466
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50433e6a7dfbf8c50800000000000000
+      internalID: 6669760506097775621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_26
+      rect:
+        serializedVersion: 2
+        x: 2108
+        y: 480
+        width: 51
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2ab6350dd020680800000000000000
+      internalID: -8790448334269865271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_27
+      rect:
+        serializedVersion: 2
+        x: 2075
+        y: 457
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f9f9315e1991010800000000000000
+      internalID: 1160118792087379769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_28
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 449
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0dcede790c7b36f0800000000000000
+      internalID: -703832536528270067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 356
+        width: 96
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39451beff38aeb410800000000000000
+      internalID: 1494817119143023763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_30
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 425
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c493be1ef400a64a0800000000000000
+      internalID: -6599461960865334964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_31
+      rect:
+        serializedVersion: 2
+        x: 2059
+        y: 395
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9064a1faccd1bab90800000000000000
+      internalID: -7229652011864930807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_32
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 377
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85ef245e96308e30800000000000000
+      internalID: 4503659681015653773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_33
+      rect:
+        serializedVersion: 2
+        x: 2043
+        y: 287
+        width: 114
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ff432c94a28ade0800000000000000
+      internalID: -1321759994354008219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 209
+        width: 51
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9fe10884340105f0800000000000000
+      internalID: -792347435773857893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_35
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 319
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05be26ec67ea6a90800000000000000
+      internalID: -7319783789433015025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_36
+      rect:
+        serializedVersion: 2
+        x: 2035
+        y: 194
+        width: 106
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16707a70095308890800000000000000
+      internalID: -7457902090205591711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_37
+      rect:
+        serializedVersion: 2
+        x: 2122
+        y: 295
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ffbe01623a764b0800000000000000
+      internalID: -5447205840393339046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_38
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 236
+        width: 56
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6507b67c8ca298420800000000000000
+      internalID: 2632682499002298454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_39
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 272
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebcef65de2cb85c40800000000000000
+      internalID: 5501353854168460478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_40
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 224
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c445d215a175ee3a0800000000000000
+      internalID: -6634269430527470516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_41
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 240
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97358868b1370500800000000000000
+      internalID: 362312963123918746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_42
+      rect:
+        serializedVersion: 2
+        x: 2138
+        y: 226
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340560ed55935b970800000000000000
+      internalID: 8769978890333868099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_43
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 176
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0659f8bcbba3034a0800000000000000
+      internalID: -6615723274358778528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_44
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 162
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e24a36d53ad51c0800000000000000
+      internalID: -4513271630056378753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_45
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 146
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffbed8ccb90e734b0800000000000000
+      internalID: -5460649063407031297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_46
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 156
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ece66f4d39e1ee0800000000000000
+      internalID: -1288429900504576436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_47
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 119
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2edfc4bef4ca9adb0800000000000000
+      internalID: -4780100070226985502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 29
+        width: 67
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c598bddfc2aec90800000000000000
+      internalID: -7139844790420939702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_49
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 71
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d2eedd1ae9dc4b0800000000000000
+      internalID: -5418500358606541440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_50
+      rect:
+        serializedVersion: 2
+        x: 2087
+        y: 55
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d9b196430c313f0800000000000000
+      internalID: -931189366601310941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_51
+      rect:
+        serializedVersion: 2
+        x: 2097
+        y: 69
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942b5553b90493550800000000000000
+      internalID: 6141010602255299145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_52
+      rect:
+        serializedVersion: 2
+        x: 2154
+        y: 71
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8471e592627692950800000000000000
+      internalID: 6424779757021173576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_53
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 55
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c8db7a2b39d20c0800000000000000
+      internalID: -4598857248947729384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_54
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 48
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6511d7133fd7a570800000000000000
+      internalID: 8477990234084152684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_55
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 35
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652bbedb7b989bc60800000000000000
+      internalID: 7834444449046049366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rogo_56
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 34
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7e17f466040efb0800000000000000
+      internalID: -4620622409518422066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rogo_0: -8408871977999633570
+      rogo_1: 8309415804419797662
+      rogo_10: -2720740896067367733
+      rogo_11: 624706088517551639
+      rogo_12: 8627296361556068855
+      rogo_13: -8737862100927898010
+      rogo_14: -7542875722848645518
+      rogo_15: 490393527512955730
+      rogo_16: -7693109506540106892
+      rogo_17: 591361690435755835
+      rogo_18: 2634926927852805423
+      rogo_19: -973105836265428167
+      rogo_2: -5379120765492053264
+      rogo_20: -5761701119319558086
+      rogo_21: 822377376100387481
+      rogo_22: 8059728556765756664
+      rogo_23: 6886689860078986850
+      rogo_24: 7650436262511799556
+      rogo_25: 6669760506097775621
+      rogo_26: -8790448334269865271
+      rogo_27: 1160118792087379769
+      rogo_28: -703832536528270067
+      rogo_29: 1494817119143023763
+      rogo_3: -5441493433468162446
+      rogo_30: -6599461960865334964
+      rogo_31: -7229652011864930807
+      rogo_32: 4503659681015653773
+      rogo_33: -1321759994354008219
+      rogo_34: -792347435773857893
+      rogo_35: -7319783789433015025
+      rogo_36: -7457902090205591711
+      rogo_37: -5447205840393339046
+      rogo_38: 2632682499002298454
+      rogo_39: 5501353854168460478
+      rogo_4: -3096051762920933236
+      rogo_40: -6634269430527470516
+      rogo_41: 362312963123918746
+      rogo_42: 8769978890333868099
+      rogo_43: -6615723274358778528
+      rogo_44: -4513271630056378753
+      rogo_45: -5460649063407031297
+      rogo_46: -1288429900504576436
+      rogo_47: -4780100070226985502
+      rogo_48: -7139844790420939702
+      rogo_49: -5418500358606541440
+      rogo_5: -8308736954104902005
+      rogo_50: -931189366601310941
+      rogo_51: 6141010602255299145
+      rogo_52: 6424779757021173576
+      rogo_53: -4598857248947729384
+      rogo_54: 8477990234084152684
+      rogo_55: 7834444449046049366
+      rogo_56: -4620622409518422066
+      rogo_6: 2487855330216551881
+      rogo_7: 8556613394248123039
+      rogo_8: 3983102475031182856
+      rogo_9: -29383660052639628
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
