@@ -297,6 +297,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: 'block '
       objectReference: {fileID: 0}
+    - target: {fileID: 8777310280985347205, guid: f2f466581069ce547acb593f592d5d78, type: 3}
+      propertyPath: m_SortingOrder
+      value: 10
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
